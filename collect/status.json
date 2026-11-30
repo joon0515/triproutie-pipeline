@@ -48,8 +48,8 @@
   },
   "official_sites": {
    "failing": 0,
-   "ok_today": 5,
-   "rows_last": 0,
+   "ok_today": 1,
+   "rows_last": 39,
    "shards": 6
   },
   "open_dataset": {
@@ -60,9 +60,9 @@
   },
   "overture_places": {
    "failing": 0,
-   "ok_today": 12,
-   "rows_last": 50073462,
-   "shards": 192
+   "ok_today": 6,
+   "rows_last": 50088035,
+   "shards": 198
   },
   "taiwan_tourism": {
    "failing": 0,
@@ -72,7 +72,7 @@
   },
   "wikidata_official": {
    "failing": 0,
-   "ok_today": 0,
+   "ok_today": 1,
    "rows_last": 5614,
    "shards": 1
   },
@@ -83,5 +83,5 @@
    "shards": 10
   }
  },
- "updated": "2026-11-28T23:50Z"
+ "updated": "2026-11-30T01:11Z"
 }
