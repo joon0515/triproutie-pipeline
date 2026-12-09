@@ -18,7 +18,7 @@
   },
   "catalog_discover": {
    "failing": 0,
-   "ok_today": 0,
+   "ok_today": 1,
    "rows_last": 0,
    "shards": 1
   },
@@ -31,8 +31,8 @@
   "fsq_os_places": {
    "failing": 0,
    "ok_today": 1,
-   "rows_last": 91463237,
-   "shards": 205
+   "rows_last": 91464593,
+   "shards": 206
   },
   "holidays_lib": {
    "failing": 0,
@@ -48,8 +48,8 @@
   },
   "official_sites": {
    "failing": 0,
-   "ok_today": 3,
-   "rows_last": 206,
+   "ok_today": 2,
+   "rows_last": 192,
    "shards": 6
   },
   "open_dataset": {
@@ -83,5 +83,5 @@
    "shards": 10
   }
  },
- "updated": "2026-12-08T06:59Z"
+ "updated": "2026-12-09T04:43Z"
 }
